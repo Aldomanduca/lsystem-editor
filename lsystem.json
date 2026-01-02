@@ -1,0 +1,9 @@
+{
+    "axiom": "F",
+    "angleDeg": 25.7,
+    "step": 6.0,
+    "iterations": 4,
+    "rules": {
+        "F": "FF-[-F+F+F]+[+F-F-F]"
+    }
+}
